@@ -26,9 +26,11 @@ Project 7 Chapter 16: Natural Language Processing<br>
 [Link to Project on Google](https://drive.google.com/drive/folders/1CHOpRUprGDdt9lh3uQF9kuj_Amd_JEAz)<br>
 <br>
 Individual project notebooks:<br>
+Project 1 (Machine Learning Review): https://docs.google.com/document/d/1e393YIEMVRqWFofnwumj78WP38-Er4vziG0R0RE6Iq8/edit<br>
+Project 2 (Classification): https://colab.research.google.com/drive/1wYCySVN7CjMtdg0gKEWskZ-R6ypX-D_6<br>
+Project 3 (Support Vector Machines): https://colab.research.google.com/drive/1RRfyNOaVPowijEjrPPPIpG7vrfM1w8hR<br>
 Project 4 (Decision Trees): https://colab.research.google.com/drive/1zuqdnmhOMY80-DuJQtuh5kX-qC5EUFBd<br>
 Project 5 (Dimensionality Reduction): https://colab.research.google.com/drive/1ET-7huYgNt-tv1kLNHA-ssvk22Y_LjuK<br>
 Project 6 (Keras ANN): https://colab.research.google.com/drive/1v_snHljY8WXSJcPkI14aEy7qW3PWrm8V<br>
 Project 7 (NLP SMS Spam): https://colab.research.google.com/drive/1tjQZKpXcAp1zaIV_K6AKE3hqzjZAKocn<br>
-(Project 1–3 notebook links to be added once Rakesh supplies them.)<br>
 
